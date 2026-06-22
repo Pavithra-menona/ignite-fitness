@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGNITE FITNESS | Opening Soon</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,.85);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:800;
+    color:#ff2b2b;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    margin:0 15px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff2b2b;
+}
+
+.btn{
+    background:#ff2b2b;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #ff2b2b;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 10%;
+    background:
+    linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),
+    url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:5rem;
+    line-height:1;
+    margin-bottom:20px;
+}
+
+.hero span{
+    color:#ff2b2b;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    color:#ddd;
+    font-size:1.1rem;
+}
+
+.hero-buttons{
+    margin-top:30px;
+}
+
+.hero-buttons a{
+    text-decoration:none;
+    margin:10px;
+}
+
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    font-size:3rem;
+    color:#ff2b2b;
+}
+
+.about{
+    max-width:1000px;
+    margin:auto;
+    text-align:center;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#111;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #222;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(255,43,43,.4);
+}
+
+.card h3{
+    color:#ff2b2b;
+    margin-bottom:10px;
+}
+
+.plans{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.plan{
+    background:#111;
+    text-align:center;
+    padding:40px;
+    border-radius:15px;
+    border:1px solid #222;
+}
+
+.featured{
+    border:2px solid #ff2b2b;
+    transform:scale(1.05);
+}
+
+.price{
+    font-size:3rem;
+    color:#ff2b2b;
+    margin:20px 0;
+    font-weight:700;
+}
+
+.progress{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.step{
+    background:#111;
+    padding:20px;
+    border-radius:12px;
+    min-width:180px;
+    text-align:center;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-form{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact-form input{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    background:#111;
+    color:white;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:30px;
+}
+
+.countdown{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    background:#111;
+    padding:20px;
+    border-radius:12px;
+    width:120px;
+}
+
+.time-box h3{
+    font-size:2rem;
+    color:#ff2b2b;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    font-size:28px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:3rem;
+}
+
+nav{
+    display:none;
+}
+
+.featured{
+    transform:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">IGNITE FITNESS</div>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#plans">Plans</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="btn">Pre Register</button>
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>SOMETHING <span>STRONG</span><br>IS COMING</h1>
+
+<p>
+A premium fitness destination is opening soon.
+Join now and become one of our founding members.
+</p>
+
+<div class="hero-buttons">
+<a href="#contact" class="btn">Join Waitlist</a>
+</div>
+
+<div class="countdown">
+<div class="time-box">
+<h3 id="days">00</h3>
+<p>Days</p>
+</div>
+
+<div class="time-box">
+<h3 id="hours">00</h3>
+<p>Hours</p>
+</div>
+
+<div class="time-box">
+<h3 id="minutes">00</h3>
+<p>Minutes</p>
+</div>
+
+<div class="time-box">
+<h3 id="seconds">00</h3>
+<p>Seconds</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="about">
+
+<div class="title">
+<h2>More Than A Gym</h2>
+</div>
+
+<div class="about">
+<p>
+Ignite Fitness is being built to create a motivating,
+high-energy training environment focused on results.
+</p>
+</div>
+
+</section>
+
+<section id="facilities">
+
+<div class="title">
+<h2>Coming Facilities</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Strength Zone</h3>
+<p>Premium strength equipment.</p>
+</div>
+
+<div class="card">
+<h3>Cardio Zone</h3>
+<p>Latest cardio machines.</p>
+</div>
+
+<div class="card">
+<h3>Functional Area</h3>
+<p>Mobility and performance training.</p>
+</div>
+
+<div class="card">
+<h3>Spacious Floor</h3>
+<p>Comfortable workout environment.</p>
+</div>
+
+</div>
+</section>
+
+<section id="plans">
+
+<div class="title">
+<h2>Founding Member Offers</h2>
+</div>
+
+<div class="plans">
+
+<div class="plan">
+<h3>Basic</h3>
+<div class="price">₹999</div>
+<p>Monthly Membership</p>
+</div>
+
+<div class="plan featured">
+<h3>Pro</h3>
+<div class="price">₹2499</div>
+<p>Quarterly Membership</p>
+</div>
+
+<div class="plan">
+<h3>Elite</h3>
+<div class="price">₹7499</div>
+<p>Yearly Membership</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="title">
+<h2>Construction Progress</h2>
+</div>
+
+<div class="progress">
+<div class="step">Planning ✓</div>
+<div class="step">Renovation 🚧</div>
+<div class="step">Equipment Setup</div>
+<div class="step">Opening Soon 🎉</div>
+</div>
+
+</section>
+
+<section id="contact">
+
+<div class="title">
+<h2>Join The Waitlist</h2>
+</div>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<input type="text" placeholder="Phone Number">
+
+<button class="btn">Notify Me</button>
+
+</div>
+
+</section>
+
+<footer>
+<h3>IGNITE FITNESS</h3>
+<p>Your Best Self Is Worth The Wait.</p>
+</footer>
+
+<a href="#" class="whatsapp">💬</a>
+
+<script>
+
+const launchDate =
+new Date("December 31, 2026 00:00:00").getTime();
+
+setInterval(() => {
+
+const now = new Date().getTime();
+
+const distance = launchDate - now;
+
+document.getElementById("days").innerHTML =
+Math.floor(distance/(1000*60*60*24));
+
+document.getElementById("hours").innerHTML =
+Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+document.getElementById("minutes").innerHTML =
+Math.floor((distance%(1000*60*60))/(1000*60));
+
+document.getElementById("seconds").innerHTML =
+Math.floor((distance%(1000*60))/1000);
+
+},1000);
+
+</script>
+
+</body>
+</html>
